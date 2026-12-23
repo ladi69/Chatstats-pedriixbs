@@ -1,0 +1,22 @@
+:root{color-scheme:dark;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#11101b;color:#f5f2ff}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 85% 0%,#362358 0,transparent 42%),#11101b;min-height:100vh}
+main{max-width:760px;margin:auto;padding:48px 20px}
+header{padding:12px 0 30px}
+.eyebrow,.section-title span{font-size:.75rem;letter-spacing:.13em;font-weight:750;color:#c9b5ff}
+.dot{display:inline-block;width:9px;height:9px;background:#ad8aff;border-radius:50%;margin-right:5px}
+h1{font-size:clamp(2.5rem,8vw,4.6rem);letter-spacing:-.055em;line-height:1;margin:20px 0 10px}
+.intro{color:#c6c1d5;font-size:1.15rem;margin:0 0 20px}
+.details{display:flex;flex-wrap:wrap;gap:8px}
+.details span{background:#242038;border:1px solid #3c3254;border-radius:20px;padding:7px 12px;font-size:.8rem;color:#ddd5ef}
+section{background:#1b1929;border:1px solid #343047;border-radius:18px;padding:20px}
+.section-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+h2{font-size:1.35rem;margin:0}
+ol{padding:0;margin:0;list-style:none}
+li{display:flex;align-items:center;gap:12px;padding:13px 10px;border-bottom:1px solid #353047}
+li:first-child{background:#332548;border-radius:10px;border:1px solid #674994}
+.rank{width:32px;text-align:center;color:#c3b4e9;font-weight:700}
+.name{flex:1;overflow-wrap:anywhere;font-weight:600}
+.points{white-space:nowrap;color:#d9c6ff;font-variant-numeric:tabular-nums}
+#empty,footer{color:#bcb5ce;font-size:.9rem;line-height:1.6}
+footer{padding:22px 4px}
