@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:30:44.773721+00:00",
+  "updated_at": "2026-12-24T12:31:47.021104+00:00",
   "entries": [
     {
       "username": "daavid_br__",
@@ -7,14 +7,22 @@
     },
     {
       "username": "z_phoeniix",
+      "points": 41.25
+    },
+    {
+      "username": "tor988",
       "points": 40
+    },
+    {
+      "username": "ladii69",
+      "points": 38.75
     },
     {
       "username": "numerodetelefonoocupado",
       "points": 38.75
     },
     {
-      "username": "tor988",
+      "username": "sebasyache32_",
       "points": 38.75
     },
     {
@@ -22,24 +30,16 @@
       "points": 37.5
     },
     {
-      "username": "ladii69",
-      "points": 37.5
-    },
-    {
-      "username": "sebasyache32_",
-      "points": 37.5
+      "username": "bliitzbs",
+      "points": 35
     },
     {
       "username": "marcaoblanca_exoria",
       "points": 35
     },
     {
-      "username": "bliitzbs",
-      "points": 33.75
-    },
-    {
       "username": "martinete012",
-      "points": 32.5
+      "points": 33.75
     },
     {
       "username": "jossee28",
@@ -86,20 +86,20 @@
       "points": 10
     },
     {
+      "username": "yusepetor",
+      "points": 10
+    },
+    {
       "username": "ivaanits",
       "points": 9
     },
     {
-      "username": "yusepetor",
-      "points": 9
+      "username": "noshiixbs",
+      "points": 8.75
     },
     {
       "username": "panamera28_",
       "points": 8.75
-    },
-    {
-      "username": "noshiixbs",
-      "points": 7.5
     }
   ]
 }
