@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-24T13:53:47.072395+00:00",
+  "updated_at": "2026-12-24T13:54:49.306439+00:00",
   "entries": [
+    {
+      "username": "sebasyache32_",
+      "points": 98.75
+    },
     {
       "username": "tor988",
       "points": 98.75
     },
     {
-      "username": "sebasyache32_",
-      "points": 97.5
-    },
-    {
       "username": "daavid_br__",
-      "points": 91.25
+      "points": 92.5
     },
     {
       "username": "a_casanova653",
-      "points": 88.75
+      "points": 90
     },
     {
       "username": "ladii69",
@@ -79,7 +79,11 @@
     },
     {
       "username": "zynkoo0",
-      "points": 17
+      "points": 18
+    },
+    {
+      "username": "solarflare3000",
+      "points": 17.5
     },
     {
       "username": "daviiidgz_",
@@ -90,16 +94,12 @@
       "points": 16.25
     },
     {
-      "username": "solarflare3000",
+      "username": "templuxmapache",
       "points": 16.25
     },
     {
       "username": "whizzzak",
       "points": 16.25
-    },
-    {
-      "username": "hopelesscalvonozowner",
-      "points": 16
     }
   ]
 }
