@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-24T11:40:22.924803+00:00",
+  "updated_at": "2026-12-24T11:41:25.910704+00:00",
   "entries": [
     {
       "username": "daavid_br__",
       "points": 7.5
     },
     {
+      "username": "ladii69",
+      "points": 6.25
+    },
+    {
+      "username": "pesito_11",
+      "points": 6.25
+    },
+    {
       "username": "z_phoeniix",
       "points": 6.25
     },
     {
-      "username": "ladii69",
-      "points": 5
-    },
-    {
       "username": "numerodetelefonoocupado",
-      "points": 5
-    },
-    {
-      "username": "pesito_11",
       "points": 5
     },
     {
@@ -27,6 +27,14 @@
     },
     {
       "username": "a_casanova653",
+      "points": 3.75
+    },
+    {
+      "username": "samcco3",
+      "points": 3.75
+    },
+    {
+      "username": "sebasyache32_",
       "points": 3.75
     },
     {
@@ -46,6 +54,10 @@
       "points": 2.5
     },
     {
+      "username": "martinete012",
+      "points": 2.5
+    },
+    {
       "username": "nabilbg20",
       "points": 2.5
     },
@@ -54,12 +66,12 @@
       "points": 2.5
     },
     {
-      "username": "samcco3",
+      "username": "pedriixbs",
       "points": 2.5
     },
     {
-      "username": "sebasyache32_",
-      "points": 2.5
+      "username": "blerp",
+      "points": 2
     },
     {
       "username": "loudflamingo7",
@@ -88,18 +100,6 @@
     {
       "username": "manuu_blk",
       "points": 1.25
-    },
-    {
-      "username": "martinete012",
-      "points": 1.25
-    },
-    {
-      "username": "pedriixbs",
-      "points": 1.25
-    },
-    {
-      "username": "blerp",
-      "points": 1
     }
   ]
 }
