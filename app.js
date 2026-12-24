@@ -7,7 +7,14 @@ const dateFormat = new Intl.DateTimeFormat("es-ES", {
 });
 async function refresh() {
   try {
-    const response = await fetch("./ranking.json?t=" + Date.now(), { cache: "no-store" });
+    const dataUrl = "https://raw.githubusercontent.com/ladi69/Chatstats-pedriixbs/ranking-data/ranking.json";
+    let response;
+    try {
+      response = await fetch(dataUrl + "?t=" + Date.now(), { cache: "no-store" });
+      if (!response.ok) throw new Error("Datos no disponibles");
+    } catch {
+      response = await fetch("./ranking.json?t=" + Date.now(), { cache: "no-store" });
+    }
     if (!response.ok) throw new Error("No disponible");
     const data = await response.json();
     const items = data.entries.slice(0, 25).map((entry, index) => {
