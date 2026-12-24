@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-24T12:19:19.006982+00:00",
+  "updated_at": "2026-12-24T12:20:21.197772+00:00",
   "entries": [
     {
       "username": "daavid_br__",
-      "points": 35
+      "points": 36.25
     },
     {
       "username": "numerodetelefonoocupado",
-      "points": 32.5
+      "points": 33.75
     },
     {
       "username": "z_phoeniix",
-      "points": 32.5
+      "points": 33.75
+    },
+    {
+      "username": "a_casanova653",
+      "points": 31.25
+    },
+    {
+      "username": "sebasyache32_",
+      "points": 31.25
     },
     {
       "username": "tor988",
       "points": 31.25
     },
     {
-      "username": "a_casanova653",
-      "points": 30
-    },
-    {
       "username": "ladii69",
       "points": 30
     },
     {
-      "username": "sebasyache32_",
-      "points": 30
+      "username": "marcaoblanca_exoria",
+      "points": 27.5
     },
     {
       "username": "bliitzbs",
-      "points": 26.25
-    },
-    {
-      "username": "marcaoblanca_exoria",
       "points": 26.25
     },
     {
@@ -86,6 +86,10 @@
       "points": 7.75
     },
     {
+      "username": "abelito845",
+      "points": 7
+    },
+    {
       "username": "afrikaoss_blk",
       "points": 7
     },
@@ -94,12 +98,8 @@
       "points": 7
     },
     {
-      "username": "7mso7",
-      "points": 6.25
-    },
-    {
-      "username": "abelito845",
-      "points": 6
+      "username": "yusepetor",
+      "points": 7
     }
   ]
 }
