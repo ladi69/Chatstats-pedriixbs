@@ -1,8 +1,12 @@
 {
-  "updated_at": "2026-12-24T11:53:50.423918+00:00",
+  "updated_at": "2026-12-24T11:54:52.757454+00:00",
   "entries": [
     {
       "username": "daavid_br__",
+      "points": 17.5
+    },
+    {
+      "username": "z_phoeniix",
       "points": 16.25
     },
     {
@@ -10,16 +14,12 @@
       "points": 15
     },
     {
-      "username": "z_phoeniix",
+      "username": "tor988",
       "points": 15
     },
     {
-      "username": "tor988",
-      "points": 13.75
-    },
-    {
       "username": "a_casanova653",
-      "points": 12.5
+      "points": 13.75
     },
     {
       "username": "ladii69",
@@ -30,39 +30,39 @@
       "points": 12.5
     },
     {
+      "username": "jossee28",
+      "points": 12
+    },
+    {
       "username": "paulosh_gamer",
       "points": 11.25
     },
     {
-      "username": "jossee28",
-      "points": 11
+      "username": "marcaoblanca_exoria",
+      "points": 10
+    },
+    {
+      "username": "martinete012",
+      "points": 10
     },
     {
       "username": "pesito_11",
       "points": 10
     },
     {
-      "username": "marcaoblanca_exoria",
-      "points": 8.75
-    },
-    {
-      "username": "martinete012",
-      "points": 8.75
-    },
-    {
       "username": "bliitzbs",
-      "points": 7.5
+      "points": 8.75
     },
     {
       "username": "chaarry13",
       "points": 7.5
     },
     {
-      "username": "7mso7",
-      "points": 6.25
+      "username": "manuu_blk",
+      "points": 7.5
     },
     {
-      "username": "manuu_blk",
+      "username": "7mso7",
       "points": 6.25
     },
     {
@@ -86,6 +86,10 @@
       "points": 4
     },
     {
+      "username": "pedriixbs",
+      "points": 3.75
+    },
+    {
       "username": "solarflare3000",
       "points": 3.75
     },
@@ -96,10 +100,6 @@
     {
       "username": "samuu55el",
       "points": 3
-    },
-    {
-      "username": "nabilbg20",
-      "points": 2.5
     }
   ]
 }
