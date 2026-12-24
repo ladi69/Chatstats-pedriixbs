@@ -9,10 +9,12 @@ async function refresh() {
   try {
     const dataUrl = "https://raw.githubusercontent.com/ladi69/Chatstats-pedriixbs/ranking-data/ranking.json";
     let response;
+    let fallback = false;
     try {
       response = await fetch(dataUrl + "?t=" + Date.now(), { cache: "no-store" });
       if (!response.ok) throw new Error("Datos no disponibles");
     } catch {
+      fallback = true;
       response = await fetch("./ranking.json?t=" + Date.now(), { cache: "no-store" });
     }
     if (!response.ok) throw new Error("No disponible");
@@ -34,7 +36,7 @@ async function refresh() {
     ranking.replaceChildren(...items);
     empty.hidden = items.length > 0;
     updated.textContent = data.updated_at
-      ? "Datos publicados: " + dateFormat.format(new Date(data.updated_at))
+      ? (fallback ? "Datos de respaldo: " : "Datos publicados: ") + dateFormat.format(new Date(data.updated_at))
       : "Sin publicar todavía";
   } catch {
     updated.textContent = "No se pudo actualizar";
